@@ -847,6 +847,72 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &459367816
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1785846191}
+    m_Modifications:
+    - target: {fileID: 326644357935159601, guid: 4b9d8c51c9227ce409bbf1c2843ba1bb, type: 3}
+      propertyPath: m_Name
+      value: Bamboo (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 3812162595492305936, guid: 4b9d8c51c9227ce409bbf1c2843ba1bb, type: 3}
+      propertyPath: CollectionText
+      value: 
+      objectReference: {fileID: 1691434724}
+    - target: {fileID: 4417619602862724738, guid: 4b9d8c51c9227ce409bbf1c2843ba1bb, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0.03
+      objectReference: {fileID: 0}
+    - target: {fileID: 4417619602862724738, guid: 4b9d8c51c9227ce409bbf1c2843ba1bb, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 4.4
+      objectReference: {fileID: 0}
+    - target: {fileID: 4417619602862724738, guid: 4b9d8c51c9227ce409bbf1c2843ba1bb, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -0.07409377
+      objectReference: {fileID: 0}
+    - target: {fileID: 4417619602862724738, guid: 4b9d8c51c9227ce409bbf1c2843ba1bb, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4417619602862724738, guid: 4b9d8c51c9227ce409bbf1c2843ba1bb, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4417619602862724738, guid: 4b9d8c51c9227ce409bbf1c2843ba1bb, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4417619602862724738, guid: 4b9d8c51c9227ce409bbf1c2843ba1bb, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4417619602862724738, guid: 4b9d8c51c9227ce409bbf1c2843ba1bb, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4417619602862724738, guid: 4b9d8c51c9227ce409bbf1c2843ba1bb, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4417619602862724738, guid: 4b9d8c51c9227ce409bbf1c2843ba1bb, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 4b9d8c51c9227ce409bbf1c2843ba1bb, type: 3}
+--- !u!4 &459367817 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 4417619602862724738, guid: 4b9d8c51c9227ce409bbf1c2843ba1bb, type: 3}
+  m_PrefabInstance: {fileID: 459367816}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &519420028
 GameObject:
   m_ObjectHideFlags: 0
@@ -1107,6 +1173,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 4036349908773413374}
+  - {fileID: 459367817}
   - {fileID: 8902513230306379305}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -1217,7 +1284,7 @@ Rigidbody2D:
   m_Mass: 1
   m_LinearDrag: 0
   m_AngularDrag: 0.05
-  m_GravityScale: 1
+  m_GravityScale: 0
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
@@ -1228,7 +1295,7 @@ Rigidbody2D:
   m_Interpolate: 0
   m_SleepingMode: 1
   m_CollisionDetection: 0
-  m_Constraints: 0
+  m_Constraints: 4
 --- !u!212 &1799976138
 SpriteRenderer:
   m_ObjectHideFlags: 0
@@ -1290,8 +1357,8 @@ Transform:
   m_GameObject: {fileID: 1799976133}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -6.05, y: 5.63, z: 0}
-  m_LocalScale: {x: 0.08, y: 0.08, z: 1}
+  m_LocalPosition: {x: -6.21, y: 5.57, z: 0}
+  m_LocalScale: {x: 0.15, y: 0.15, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
