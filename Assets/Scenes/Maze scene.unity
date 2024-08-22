@@ -905,7 +905,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 00:00
+  m_text: 00:00:00
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -932,8 +932,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 100
-  m_fontSizeBase: 100
+  m_fontSize: 80
+  m_fontSizeBase: 80
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -1342,9 +1342,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 69880d95a2942624888b5494e4ad73d9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  player: {fileID: 1799976133}
-  teleportTo: {fileID: 1663887816}
-  canTeleport: 1
 --- !u!1 &619394800
 GameObject:
   m_ObjectHideFlags: 0
@@ -1740,9 +1737,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 69880d95a2942624888b5494e4ad73d9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  player: {fileID: 1799976133}
-  teleportTo: {fileID: 561433450}
-  canTeleport: 1
 --- !u!114 &1691434724 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 5923835371489066241, guid: a47ee739862175742aee99d2c2c2a477, type: 3}
