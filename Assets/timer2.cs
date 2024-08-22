@@ -8,12 +8,15 @@ public class timer2 : MonoBehaviour
     [SerializeField] public TextMeshProUGUI timerText;
     [SerializeField] float remainingTime;
 
+    private bool isRunning = true; //controlling the time
+
+
 
 
     // Update is called once per frame
     void Update()
     {
-        if (remainingTime > 0)
+        if (isRunning && remainingTime > 0)
         {
             remainingTime -= Time.deltaTime;
         }
@@ -31,6 +34,14 @@ public class timer2 : MonoBehaviour
         timerText.text = string.Format("{0:00}:{1:00}:{2:00}", minutes, seconds, milliseconds);
 
     }
+
+
+    // stop timing
+    public void StopTimer()
+    {
+        isRunning = false;
+    }
+
 
     //method to add time when collecting items(trying)
     public void AddTime(float timeToAdd)

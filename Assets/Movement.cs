@@ -7,6 +7,10 @@ public class PlayerMovement : MonoBehaviour
     private Rigidbody2D rb;
     private Vector2 movement;
 
+    private bool canMove = true; //controlling the player movement
+
+
+
     void Start()
     {
         rb = GetComponent<Rigidbody2D>();
@@ -14,12 +18,26 @@ public class PlayerMovement : MonoBehaviour
 
     void Update()
     {
-        movement.x = Input.GetAxis("Horizontal");
-        movement.y = Input.GetAxis("Vertical");
+        if (canMove)
+        {
+            movement.x = Input.GetAxis("Horizontal");
+            movement.y = Input.GetAxis("Vertical");
+        }
+        else
+        {
+            movement = Vector2.zero; // stop the playermovement
+        }
     }
 
     void FixedUpdate()
     {
         rb.MovePosition(rb.position + movement * moveSpeed * Time.fixedDeltaTime);
     }
+
+    //stop player movement
+    public void StopMovement()
+    {
+        canMove = false;
+    }
 }
+
