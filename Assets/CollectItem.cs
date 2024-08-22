@@ -11,6 +11,7 @@ public class CollectItem : MonoBehaviour
     public float valueMultiplier = 1.0f; // Multiplier for the time value (default is 1x)
     private float displayDuration = 0.5f; // How long to display the text
     private float displayTimer;
+    bool isActive = true;
 
 
     private timer2 timer;           // (ru-trying)Reference to the timer2 script
@@ -26,7 +27,7 @@ public class CollectItem : MonoBehaviour
 
     void OnTriggerEnter2D(Collider2D other)
     {
-        if (other.CompareTag("Player"))
+        if (other.CompareTag("Player") && isActive)
         {
             // Calculate the final time value with the multiplier
             float finalTimeValue = timeToAdd * valueMultiplier;
@@ -34,8 +35,10 @@ public class CollectItem : MonoBehaviour
             // Display the correct message based on the item
             CollectionText.text = "+" + timeToAdd + " seconds";
             displayTimer = displayDuration; // Start the display timer
+            isActive = false;
+            GetComponent<SpriteRenderer>().enabled = false;
 
-
+           //add timer + seconds
 
             // Add time to the timer(ru-trying)
             if (timer != null)
@@ -43,8 +46,7 @@ public class CollectItem : MonoBehaviour
                 timer.AddTime(timeToAdd);
             }
 
-            // Destroy the item after collection
-            Destroy(gameObject);
+            
         }
     }
 
@@ -53,10 +55,14 @@ public class CollectItem : MonoBehaviour
         // Reduce the display timer
         if (displayTimer > 0)
         {
+            
             displayTimer -= Time.deltaTime;
             if (displayTimer <= 0)
             {
                 CollectionText.text = ""; // Clear the text after the duration
+
+                // Destroy the item after collection
+                Destroy(gameObject);
             }
         }
     }
