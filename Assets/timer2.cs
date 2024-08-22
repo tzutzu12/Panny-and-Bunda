@@ -18,7 +18,7 @@ public class timer2 : MonoBehaviour
             remainingTime -= Time.deltaTime;
         }
 
-        else if (remainingTime < 0)
+        else if (remainingTime <= 0)
         {
             remainingTime = 0;
             timerText.color = Color.red;
@@ -30,4 +30,11 @@ public class timer2 : MonoBehaviour
         timerText.text = string.Format("{0:00}:{1:00}", minutes, seconds);
 
     }
+
+    //method to add time when collecting items(trying)
+    public void AddTime(float timeToAdd)
+    {
+        remainingTime += timeToAdd;
+    }
+
 }
