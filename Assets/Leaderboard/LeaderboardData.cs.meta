@@ -1,6 +1,10 @@
 fileFormatVersion: 2
 <<<<<<<< HEAD:Assets/Leaderboard/LeaderboardData.cs.meta
+<<<<<<< HEAD
 guid: c0826046020ef294a8dde5c6f1c0b5e7
+=======
+guid: 4746279b8db974e4c9e163287eb0bdf9
+>>>>>>> 5317107262d5bdaa3cb0957efe3d23ccadbf741b
 ========
 guid: 69880d95a2942624888b5494e4ad73d9
 >>>>>>>> 39f295a82502902d693fd81aa4edac1a7f73b714:Assets/PlayerTeleporter.cs.meta

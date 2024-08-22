@@ -8,7 +8,8 @@ public class CollectItem : MonoBehaviour
 {
     public TMP_Text CollectionText; // Reference to the UI Text
     public int timeToAdd;       // Time to add (3 for leaves, 5 for bamboo)
-    private float displayDuration = 2f; // How long to display the text
+    public float valueMultiplier = 1.0f; // Multiplier for the time value (default is 1x)
+    private float displayDuration = 0.5f; // How long to display the text
     private float displayTimer;
 
 
@@ -27,6 +28,9 @@ public class CollectItem : MonoBehaviour
     {
         if (other.CompareTag("Player"))
         {
+            // Calculate the final time value with the multiplier
+            float finalTimeValue = timeToAdd * valueMultiplier;
+
             // Display the correct message based on the item
             CollectionText.text = "+" + timeToAdd + " seconds";
             displayTimer = displayDuration; // Start the display timer

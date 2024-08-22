@@ -23,11 +23,12 @@ public class timer2 : MonoBehaviour
             remainingTime = 0;
             timerText.color = Color.red;
         }
+  
+        float minutes = Mathf.FloorToInt(remainingTime / 60);
+        float seconds = Mathf.FloorToInt(remainingTime % 60);
+        float milliseconds = Mathf.FloorToInt((remainingTime % 1) * 100); ;
 
-        remainingTime -= Time.deltaTime;
-        int minutes = Mathf.FloorToInt(remainingTime / 60);
-        int seconds = Mathf.FloorToInt(remainingTime % 60);
-        timerText.text = string.Format("{0:00}:{1:00}", minutes, seconds);
+        timerText.text = string.Format("{0:00}:{1:00}:{2:00}", minutes, seconds, milliseconds);
 
     }
 
