@@ -2,6 +2,8 @@ using UnityEngine;
 using UnityEngine.UI;
 using TMPro;
 
+
+
 public class CollectItem : MonoBehaviour
 {
     public TMP_Text CollectionText; // Reference to the UI Text
@@ -9,9 +11,16 @@ public class CollectItem : MonoBehaviour
     private float displayDuration = 2f; // How long to display the text
     private float displayTimer;
 
+
+    private timer2 timer;           // (ru-trying)Reference to the timer2 script
+
+
     void Start()
     {
         CollectionText.text = ""; // Ensure the text is initially empty
+
+        timer = FindObjectOfType<timer2>(); // (ru-trying)Find the timer2 script in the scene
+
     }
 
     void OnTriggerEnter2D(Collider2D other)
@@ -21,6 +30,14 @@ public class CollectItem : MonoBehaviour
             // Display the correct message based on the item
             CollectionText.text = "+" + timeToAdd + " seconds";
             displayTimer = displayDuration; // Start the display timer
+
+
+
+            // Add time to the timer(ru-trying)
+            if (timer != null)
+            {
+                timer.AddTime(timeToAdd);
+            }
 
             // Destroy the item after collection
             Destroy(gameObject);
