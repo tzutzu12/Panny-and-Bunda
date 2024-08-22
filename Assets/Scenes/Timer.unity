@@ -905,7 +905,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 00:00
+  m_text: 00:00:00
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -932,8 +932,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 100
-  m_fontSizeBase: 100
+  m_fontSize: 80
+  m_fontSizeBase: 80
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -1324,7 +1324,7 @@ Transform:
   m_GameObject: {fileID: 561433450}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 1.945, y: 4.167, z: 0}
+  m_LocalPosition: {x: 1.945, y: 4.167, z: -0.07409377}
   m_LocalScale: {x: 0.14365302, y: 0.1553767, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1339,7 +1339,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 561433450}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 69880d95a2942624888b5494e4ad73d9, type: 3}
+  m_Script: {fileID: 11500000, guid: ebbf0d0b592f7cd46977b62035a10550, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   player: {fileID: 1799976133}
@@ -1722,7 +1722,7 @@ Transform:
   m_GameObject: {fileID: 1663887816}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -5.61, y: -5.471, z: 0}
+  m_LocalPosition: {x: -5.61, y: -5.471, z: -0.07409377}
   m_LocalScale: {x: 0.2007327, y: 0.18753369, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1737,7 +1737,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1663887816}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 69880d95a2942624888b5494e4ad73d9, type: 3}
+  m_Script: {fileID: 11500000, guid: ebbf0d0b592f7cd46977b62035a10550, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   player: {fileID: 1799976133}
