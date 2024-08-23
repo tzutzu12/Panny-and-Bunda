@@ -1,11 +1,12 @@
 using UnityEngine;
+using TMPro;
 
 public class FinishTrigger : MonoBehaviour
 {
     public timer2 timerScript; // timer2
     private PlayerMovement playerMovement; // PlayerMovement
     public LeaderboardData leaderboard; // LeaderboardData(try)
-
+    public TMP_Text nameTextbox;
 
 
     void Start()
@@ -30,7 +31,7 @@ public class FinishTrigger : MonoBehaviour
 
             // Record the player's time in the leaderboard(try)
             int finalTimeInSeconds = Mathf.FloorToInt(timerScript.GetRemainingTime());
-            leaderboard.AddScore(finalTimeInSeconds);
+            leaderboard.AddScore(nameTextbox.text, finalTimeInSeconds);
 
         }
     }
