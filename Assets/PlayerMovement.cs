@@ -31,13 +31,19 @@ public class PlayerMovement : MonoBehaviour
 
     void FixedUpdate()
     {
-        rb.MovePosition(rb.position + movement * moveSpeed * Time.fixedDeltaTime);
+        rb.velocity = movement * moveSpeed;
+        //rb.MovePosition(rb.position + movement * moveSpeed * Time.fixedDeltaTime);
     }
 
     //stop player movement
     public void StopMovement()
     {
         canMove = false;
+    }
+
+    public void AllowMovement()
+    {
+        canMove = true;
     }
 }
 

@@ -14,6 +14,7 @@ public class PlayerTeleport : MonoBehaviour
         {
             teleportTo.GetComponent<PlayerTeleport>().canTeleport = false;
             player.transform.position = teleportTo.transform.position;
+            player.GetComponent<PlayerMovement>().StopMovement();
         }
     }
 
@@ -22,6 +23,7 @@ public class PlayerTeleport : MonoBehaviour
         if(collision.CompareTag("Player"))
         {
             canTeleport = true;
+            player.GetComponent<PlayerMovement>().AllowMovement();
         }
     }
 }
