@@ -2,24 +2,26 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 using TMPro;
+using System;
 
 public class LeaderboardData : MonoBehaviour
 {
     public TMP_Text text;
+    public TMP_Text nameText;
 
     //Scores are in order from high to low
-    public List<int> scores = new List<int>();
+    public List<Score> scores = new List<Score>();
 
-    public void AddScore(int score)
+    public void AddScore(string name, int score)
     {
         //Loop through all scores
         for (int i = 0; i < scores.Count; i++)
         {
             //If our newest score is higher
-            if (scores[i] < score)
+            if (scores[i].score < score)
             {
                 //Add score in that part of the list
-                scores.Insert(i, score);
+                scores.Insert(i, new Score(name, score));
 
                 //Stop the script
                 UpdateText();
@@ -29,14 +31,15 @@ public class LeaderboardData : MonoBehaviour
          
         }
         //Otherwise add score at the bottom of the list
-        scores.Add(score);
+        scores.Add(new Score(name, score));
         UpdateText();
     }
 
     //Just for testing
     public void AddRandomScore()
     {
-        AddScore(Random.Range(0, 100));
+        string name = nameText.text;
+        AddScore(name, UnityEngine.Random.Range(0, 100));
     }
 
     //Remove all scores
@@ -51,9 +54,9 @@ public class LeaderboardData : MonoBehaviour
         text.text = "";
 
         //List all the scores
-        foreach(int score in scores)
+        foreach(Score score in scores)
         {
-            text.text += score.ToString() + "<br>";
+            text.text += score.name + " " + score.score.ToString() + "<br>";
         }
     }
 
@@ -70,10 +73,25 @@ public class LeaderboardData : MonoBehaviour
         //Unity gets mad if you save an empty list, so do this if that happens
         if(scores.Count == 0)
         {
-            scores.Add(0);
+            scores.Add(new Score("", 0));
         }
 
         //Save the list of scores
         SaveSystem.SaveScore(scores);
     }
+}
+
+[Serializable]
+public struct Score
+{
+    public string name { get; set; }
+    public int score { get; set; }
+
+    public Score(string name, int score)
+    {
+        this.name = name;
+        this.score = score;
+    }
+
+
 }

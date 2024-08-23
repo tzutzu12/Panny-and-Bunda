@@ -10,9 +10,6 @@ public class timer2 : MonoBehaviour
 
     private bool isRunning = true; //controlling the time
 
-
-
-
     // Update is called once per frame
     void Update()
     {
@@ -43,10 +40,17 @@ public class timer2 : MonoBehaviour
     }
 
 
-    //method to add time when collecting items(trying)
+    //method to add time when collecting items
     public void AddTime(float timeToAdd)
     {
         remainingTime += timeToAdd;
+    }
+
+
+    // Method to get remaining time(try &exit script)
+    public float GetRemainingTime()
+    {
+        return remainingTime;
     }
 
 }
