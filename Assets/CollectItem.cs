@@ -29,8 +29,6 @@ public class CollectItem : MonoBehaviour
     {
         if (other.CompareTag("Player") && isActive)
         {
-            // Calculate the final time value with the multiplier
-            float finalTimeValue = timeToAdd * valueMultiplier;
 
             // Display the correct message based on the item
             CollectionText.text = "+" + timeToAdd + " seconds";

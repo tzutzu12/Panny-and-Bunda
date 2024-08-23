@@ -144,4 +144,5 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   CollectionText: {fileID: 0}
-  timeToAdd: 3
+  timeToAdd: 5
+  valueMultiplier: 1
