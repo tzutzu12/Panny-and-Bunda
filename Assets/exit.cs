@@ -7,7 +7,7 @@ public class FinishTrigger : MonoBehaviour
     private PlayerMovement playerMovement; // PlayerMovement
     public LeaderboardData leaderboard; // LeaderboardData(try)
     public TMP_Text nameTextbox;
-
+    public GameObject popup;
 
     void Start()
     {
@@ -32,7 +32,7 @@ public class FinishTrigger : MonoBehaviour
             // Record the player's time in the leaderboard(try)
             int finalTimeInSeconds = Mathf.FloorToInt(timerScript.GetRemainingTime());
             leaderboard.AddScore(nameTextbox.text, finalTimeInSeconds);
-
+            popup.SetActive(true);
         }
     }
 }

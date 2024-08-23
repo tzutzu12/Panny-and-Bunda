@@ -8,6 +8,7 @@ public class LeaderboardData : MonoBehaviour
 {
     public TMP_Text text;
     public TMP_Text nameText;
+    public int listMaxAmountOfScores;
 
     //Scores are in order from high to low
     public List<Score> scores = new List<Score>();
@@ -54,9 +55,14 @@ public class LeaderboardData : MonoBehaviour
         text.text = "";
 
         //List all the scores
+        int count = 0;
         foreach(Score score in scores)
         {
+            count++;
             text.text += score.name + " " + score.score.ToString() + "<br>";
+
+            if(count == listMaxAmountOfScores)
+                break;
         }
     }
 
@@ -70,6 +76,8 @@ public class LeaderboardData : MonoBehaviour
     // Called when the application is closed (or play mode is exited in the editor)
     private void OnApplicationQuit()
     {
+        
+
         //Unity gets mad if you save an empty list, so do this if that happens
         if(scores.Count == 0)
         {
