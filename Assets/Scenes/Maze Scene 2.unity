@@ -1677,6 +1677,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: dba54f5b1c91368469edda02ec8159fb, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  collectSound: {fileID: 8300000, guid: b3db76a613afdad49bd628b6e5b822af, type: 3}
   CollectionText: {fileID: 1691434724}
   timeToAdd: 8
   valueMultiplier: 1
@@ -2738,15 +2739,19 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5923835371489066241, guid: a47ee739862175742aee99d2c2c2a477, type: 3}
       propertyPath: m_fontSize
-      value: 80
+      value: 35
       objectReference: {fileID: 0}
     - target: {fileID: 5923835371489066241, guid: a47ee739862175742aee99d2c2c2a477, type: 3}
       propertyPath: m_fontAsset
       value: 
       objectReference: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
     - target: {fileID: 5923835371489066241, guid: a47ee739862175742aee99d2c2c2a477, type: 3}
+      propertyPath: m_fontStyle
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5923835371489066241, guid: a47ee739862175742aee99d2c2c2a477, type: 3}
       propertyPath: m_fontSizeBase
-      value: 80
+      value: 35
       objectReference: {fileID: 0}
     - target: {fileID: 5923835371489066241, guid: a47ee739862175742aee99d2c2c2a477, type: 3}
       propertyPath: m_isOrthographic
