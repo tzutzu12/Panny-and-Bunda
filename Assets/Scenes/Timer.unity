@@ -4617,7 +4617,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   text: {fileID: 193130026}
   nameText: {fileID: 193130026}
-  listMaxAmountOfScores: 0
+  listMaxAmountOfScores: 6
   scores: []
 --- !u!1 &2060045456
 GameObject:
