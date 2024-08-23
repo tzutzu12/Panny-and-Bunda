@@ -143,6 +143,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: dba54f5b1c91368469edda02ec8159fb, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  collectSound: {fileID: 8300000, guid: b3db76a613afdad49bd628b6e5b822af, type: 3}
   CollectionText: {fileID: 0}
   timeToAdd: 5
   valueMultiplier: 1

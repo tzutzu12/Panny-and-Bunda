@@ -2,10 +2,11 @@ using UnityEngine;
 using UnityEngine.UI;
 using TMPro;
 
-
-
 public class CollectItem : MonoBehaviour
 {
+    public AudioClip collectSound;  // Reference to the sound effect for collecting an item
+    private AudioSource audioSource;
+
     public TMP_Text CollectionText; // Reference to the UI Text
     public int timeToAdd;       // Time to add (3 for leaves, 5 for bamboo)
     public float valueMultiplier = 1.0f; // Multiplier for the time value (default is 1x)
@@ -13,47 +14,50 @@ public class CollectItem : MonoBehaviour
     private float displayTimer;
     bool isActive = true;
 
+    private timer2 timer;           // Reference to the timer2 script
 
-    private timer2 timer;           // (ru-trying)Reference to the timer2 script
-
-
-    void Start()
+    private void Start()
     {
+        // Initialize the AudioSource component
+        audioSource = gameObject.AddComponent<AudioSource>();
+        audioSource.playOnAwake = false;  // Ensure the sound doesn't play immediately
+
         CollectionText.text = ""; // Ensure the text is initially empty
 
-        timer = FindObjectOfType<timer2>(); // (ru-trying)Find the timer2 script in the scene
-
+        timer = FindObjectOfType<timer2>(); // Find the timer2 script in the scene
     }
 
-    void OnTriggerEnter2D(Collider2D other)
+    private void OnTriggerEnter2D(Collider2D other)
     {
         if (other.CompareTag("Player") && isActive)
         {
+            // Play the collect sound
+            if (collectSound != null)
+            {
+                audioSource.PlayOneShot(collectSound);
+            }
 
             // Display the correct message based on the item
             CollectionText.text = "+" + timeToAdd + " seconds";
             displayTimer = displayDuration; // Start the display timer
             isActive = false;
+
+            // Disable the sprite renderer to "hide" the item
             GetComponent<SpriteRenderer>().enabled = false;
 
-           //add timer + seconds
-
-            // Add time to the timer(ru-trying)
+            // Add time to the timer
             if (timer != null)
             {
                 timer.AddTime(timeToAdd);
             }
-
-            
         }
     }
 
-    void Update()
+    private void Update()
     {
         // Reduce the display timer
         if (displayTimer > 0)
         {
-            
             displayTimer -= Time.deltaTime;
             if (displayTimer <= 0)
             {
