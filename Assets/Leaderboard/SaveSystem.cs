@@ -6,7 +6,7 @@ using System.Runtime.Serialization.Formatters.Binary;
 
 public static class SaveSystem
 {
-    public static void SaveScore(List<int> scores)
+    public static void SaveScore(List<Score> scores)
     {
         BinaryFormatter formatter = new BinaryFormatter();
         string path = Application.persistentDataPath + "/player.score";
@@ -16,7 +16,7 @@ public static class SaveSystem
         stream.Close();
     }
 
-    public static List<int> LoadScore()
+    public static List<Score> LoadScore()
     {
         string path = Application.persistentDataPath + "/player.score";
         if(File.Exists(path))
@@ -24,7 +24,7 @@ public static class SaveSystem
             BinaryFormatter formatter = new BinaryFormatter();
             FileStream stream = new FileStream(path, FileMode.Open);
 
-            List<int> data = formatter.Deserialize(stream) as List<int>;
+            List<Score> data = formatter.Deserialize(stream) as List<Score>;
 
             stream.Close();
             return data;
@@ -32,7 +32,7 @@ public static class SaveSystem
         else
         {
             Debug.Log("No save file found");
-            return new List<int>();
+            return new List<Score>();
         }
     }
     
