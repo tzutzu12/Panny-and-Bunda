@@ -5,15 +5,15 @@ public class FinishTrigger : MonoBehaviour
 {
     public timer2 timerScript; // timer2
     private PlayerMovement playerMovement; // PlayerMovement
-    public LeaderboardData leaderboard; // LeaderboardData
-    public TMP_Text nameTextbox; // (try)
-
+    public LeaderboardData leaderboard; // LeaderboardData(try)
+    public TMP_Text nameTextbox;
+    public GameObject popup;
 
     void Start()
     {
         // import PlayerMovement and leaderboard
         playerMovement = GameObject.FindWithTag("Player").GetComponent<PlayerMovement>();
-        leaderboard = FindObjectOfType<LeaderboardData>(); 
+        leaderboard = FindObjectOfType<LeaderboardData>(); //(try)
     }
 
     void OnTriggerEnter2D(Collider2D other)
@@ -24,15 +24,15 @@ public class FinishTrigger : MonoBehaviour
             timerScript.StopTimer();
 
             // stop player moving
-            playerMovement.StopMovement();
+            playerMovement.StopMovement();//(try)
 
-            //playerMovement.enabled = false; // (day2 try)
+            //playerMovement.enabled = false; // (last time try)
 
 
-            // Record the player's time in the leaderboard(&timer2 script)
+            // Record the player's time in the leaderboard(try)
             int finalTimeInSeconds = Mathf.FloorToInt(timerScript.GetRemainingTime());
             leaderboard.AddScore(nameTextbox.text, finalTimeInSeconds);
-
+            popup.SetActive(true);
         }
     }
 }

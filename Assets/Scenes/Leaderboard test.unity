@@ -152,7 +152,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   text: {fileID: 1579768213}
-  scores: 
+  nameText: {fileID: 2126930778}
+  scores: []
 --- !u!4 &269950012
 Transform:
   m_ObjectHideFlags: 0
